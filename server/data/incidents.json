@@ -1,0 +1,68 @@
+[
+  {
+    "id": "INC-101",
+    "type": "traffic",
+    "zone": "Gulshan",
+    "severity": "high",
+    "status": "open",
+    "reportedAt": "2026-06-22T09:15:00",
+    "description": "Signal failure causing long vehicle queues",
+    "affectedPeople": 1200,
+    "internalNote": "Manual traffic police support required"
+  },
+  {
+    "id": "INC-102",
+    "type": "parking",
+    "zone": "Bashundhara",
+    "severity": "medium",
+    "status": "in_progress",
+    "reportedAt": "2026-06-22T10:05:00",
+    "description": "Parking occupancy crossed safe limit",
+    "affectedPeople": 350,
+    "internalNote": "Redirect vehicles to nearby parking zone"
+  },
+  {
+    "id": "INC-103",
+    "type": "network",
+    "zone": "Mirpur-10",
+    "severity": "critical",
+    "status": "open",
+    "reportedAt": "2026-06-22T08:40:00",
+    "description": "Mobile tower outage reported",
+    "affectedPeople": 8000,
+    "internalNote": "Backhaul link unstable"
+  },
+  {
+    "id": "INC-104",
+    "type": "traffic",
+    "zone": "Farmgate",
+    "severity": "critical",
+    "status": "open",
+    "reportedAt": "2026-06-22T11:10:00",
+    "description": "Major road blockage near metro construction",
+    "affectedPeople": 1500,
+    "internalNote": "Escalate to traffic control room"
+  },
+  {
+    "id": "INC-105",
+    "type": "parking",
+    "zone": "Dhanmondi",
+    "severity": "low",
+    "status": "resolved",
+    "reportedAt": "2026-06-22T07:50:00",
+    "description": "Temporary payment machine issue",
+    "affectedPeople": 80,
+    "internalNote": "Machine restarted successfully"
+  },
+  {
+    "id": "INC-106",
+    "type": "network",
+    "zone": "Uttara",
+    "severity": "medium",
+    "status": "in_progress",
+    "reportedAt": "2026-06-22T10:30:00",
+    "description": "Weak signal complaints from users",
+    "affectedPeople": 2200,
+    "internalNote": "Field engineer assigned"
+  }
+]

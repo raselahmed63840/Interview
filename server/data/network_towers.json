@@ -1,0 +1,26 @@
+[
+  {
+    "id": "T-201",
+    "zone": "Mirpur-10",
+    "operator": "CityTel",
+    "signalStrength": "poor",
+    "status": "down",
+    "affectedUsers": 8000
+  },
+  {
+    "id": "T-202",
+    "zone": "Uttara",
+    "operator": "CityTel",
+    "signalStrength": "medium",
+    "status": "degraded",
+    "affectedUsers": 2200
+  },
+  {
+    "id": "T-203",
+    "zone": "Gulshan-1",
+    "operator": "SkyConnect",
+    "signalStrength": "good",
+    "status": "active",
+    "affectedUsers": 0
+  }
+]

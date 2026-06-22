@@ -1,0 +1,34 @@
+[
+  {
+    "id": "P-01",
+    "name": "Gulshan Central Parking",
+    "zone": "Gulshan-1",
+    "capacity": 500,
+    "occupied": 455,
+    "status": "active"
+  },
+  {
+    "id": "P-02",
+    "name": "Bashundhara Block-C Parking",
+    "zone": "Bashundhara",
+    "capacity": 700,
+    "occupied": 690,
+    "status": "active"
+  },
+  {
+    "id": "P-03",
+    "name": "Dhanmondi Lake Parking",
+    "zone": "Dhanmondi",
+    "capacity": 300,
+    "occupied": 180,
+    "status": "active"
+  },
+  {
+    "id": "P-04",
+    "name": "Farmgate Public Parking",
+    "zone": "Farmgate",
+    "capacity": 250,
+    "occupied": 275,
+    "status": "active"
+  }
+]
